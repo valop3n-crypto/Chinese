@@ -1,0 +1,36 @@
+{
+  "name": "Chinese Passport · Tiếng Trung công việc",
+  "short_name": "Chinese Passport",
+  "description": "Luyện nghe nói tiếng Trung: tiếp khách, đặt xưởng, hằng ngày.",
+  "id": "/Chinese/",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4a0f1b",
+  "theme_color": "#4a0f1b",
+  "lang": "vi",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
